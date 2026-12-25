@@ -30,12 +30,7 @@ I am a **Student**, **Freelance Full-Stack Developer**, and **Co-Founder at Shiv
 | [**shiva-foundation**](https://github.com/vishalgangwar85/shiva-foundation) | Next.js • TypeScript | Official corporate platform for Shiva Foundation (Tech, Real Estate, NGO, Seminars & Admin Portal). |
 | **propnexus-real-estate** *(Private)* | TypeScript • Full-Stack | PropNexus Real Estate Management System with Visitor, Admin, Agent, and Client portals (RBAC). |
 | [**MERN_STACK_GYM_WEBSTITE_WITH_EMAIL_FUNCTIONALITY**](https://github.com/vishalgangwar85/MERN_STACK_GYM_WEBSTITE_WITH_EMAIL_FUNCTIONALITY) | MongoDB • Express • React • Node.js | Full-stack MERN gym web application with automated email notification workflows. |
-| [**tanstack-template**](https://github.com/vishalgangwar85/tanstack-template) | TypeScript • Vite • Convex | Full-stack TanStack starter template with Convex backend and Netlify deployment config. |
 | [**My-Portfolio-**](https://github.com/vishalgangwar85/My-Portfolio-) | HTML • CSS • JS | Personal developer portfolio website ([Live Demo](https://vishal-gangwar-portfolio.netlify.app/)). |
-| [**plant-store-**](https://github.com/vishalgangwar85/plant-store-) | HTML • CSS | Responsive plant store e-commerce landing and product showcase pages. |
-| [**school-management-website**](https://github.com/vishalgangwar85/school-management-website) | Web / EdTech | School management website project archive. |
-| [**edumatrix-vs**](https://github.com/vishalgangwar85/edumatrix-vs) | Education Tech | EduMatrix learning and academic management project archive. |
-| [**school-management-system**](https://github.com/vishalgangwar85/school-management-system) | EdTech / Operations | School administration and student workflow management repository. |
 
 ---
 
