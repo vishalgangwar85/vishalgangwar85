@@ -2,7 +2,7 @@
 
 # Vishal Gangwar
 
-### Founder & Chairman — **Shiva Foundation**
+### CoFounder  — **Shiva Foundation**
 **Enterprise Software & Web Engineering • Real Estate Advisory • NGO Social Impact • Youth School Seminars**
 
 [![GitHub](https://img.shields.io/badge/GitHub-vishalgangwar85-080b10?style=for-the-badge&logo=github&logoColor=d4af37)](https://github.com/vishalgangwar85)
