@@ -6,6 +6,7 @@
 **React • Node.js • Express.js • MongoDB • Tailwind CSS • REST APIs**
 
 [![GitHub](https://img.shields.io/badge/GitHub-vishalgangwar85-080b10?style=for-the-badge&logo=github&logoColor=d4af37)](https://github.com/vishalgangwar85)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-0f141d?style=for-the-badge&labelColor=080b10&color=2563eb)](https://vishal-gangwar-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vishal_Gangwar-0f141d?style=for-the-badge&logo=linkedin&logoColor=38bdf8)](https://linkedin.com/in/vishal-gangwar-9426bb33a/)
 [![Hospital Live Demo](https://img.shields.io/badge/Live_Demo-Hospital_System-0f141d?style=for-the-badge&labelColor=080b10&color=0d9488)](https://omvra-hospital.vercel.app/)
 [![Shiva Foundation](https://img.shields.io/badge/Shiva_Foundation-Platform-0f141d?style=for-the-badge&labelColor=080b10&color=d4af37)](https://github.com/vishalgangwar85/shiva-foundation)
@@ -28,7 +29,7 @@ I am a **Full-Stack Web Developer**, **MCA Student** at Invertis University (Bar
 
 | Project | Repository | Verified Tech Stack | Highlights |
 | :--- | :--- | :--- | :--- |
-| **Personal Portfolio** | `portfolio` *(Private)* | HTML5 • CSS3 • Vanilla JS • Node.js • Express.js • MongoDB | Full-stack developer portfolio with REST APIs, atomic MongoDB visitor analytics, duplicate-safe contact form, HMAC HTTP-only cookie admin dashboard, Helmet CSP, and automated Node.js API tests. |
+| **Personal Portfolio** | `portfolio` *(Private)* | HTML5 • CSS3 • Vanilla JS • Node.js • Express.js • MongoDB | Full-stack developer portfolio with REST APIs, atomic MongoDB visitor analytics, duplicate-safe contact form, HMAC HTTP-only cookie admin dashboard, Helmet CSP, and automated Node.js API tests · [Live Site](https://vishal-gangwar-portfolio.vercel.app/) |
 | **Hospital Management System** | `omvra-hospital-system` *(Private)* | React 18 • Tailwind CSS • Node.js • Express.js • MongoDB • JWT | Full-stack management platform for Shri Om Vra Multi Speciality Hospital with Patient, Doctor, Staff & Admin portals, appointment scheduling, PDFKit attendance reports, Nodemailer alerts & Chart.js analytics · [Live Demo](https://omvra-hospital.vercel.app/) |
 | **Real Estate Platform** | `real-estate-platform` *(Private)* | React 19 • Vite • Tailwind CSS • Node.js • Express.js • MongoDB • Cloudinary • JWT | Real estate business management platform (*Aurelia Global Realty*) with Buy/Rent/Lease property search, Admin & Agent RBAC dashboards, listing approval workflows, Cloudinary uploads, CMS settings & WhatsApp lead integration. |
 
@@ -69,6 +70,7 @@ I am a **Full-Stack Web Developer**, **MCA Student** at Invertis University (Bar
 
 Open to **Full-Stack Software Engineering roles**, **Freelance Web Development**, and **Technical Collaborations**.
 
+- **Portfolio:** [vishal-gangwar-portfolio.vercel.app](https://vishal-gangwar-portfolio.vercel.app/)
 - **Email:** [vishalgangwar8532@gmail.com](mailto:vishalgangwar8532@gmail.com)
 - **LinkedIn:** [linkedin.com/in/vishal-gangwar-9426bb33a](https://linkedin.com/in/vishal-gangwar-9426bb33a/)
 - **Location:** Bareilly, Uttar Pradesh, India
