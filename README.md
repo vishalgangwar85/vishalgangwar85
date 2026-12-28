@@ -29,7 +29,7 @@ I am a **Student**, **Freelance Full-Stack Developer**, and **Co-Founder at Shiv
 | :--- | :--- | :--- |
 | [**shiva-foundation**](https://github.com/vishalgangwar85/shiva-foundation) | Next.js • TypeScript | Official corporate platform for Shiva Foundation (Tech, Real Estate, NGO, Seminars & Admin Portal). |
 | **propnexus-real-estate** *(Private)* | TypeScript • Full-Stack | PropNexus Real Estate Management System with Visitor, Admin, Agent, and Client portals (RBAC). |
-| [**My-Portfolio-**](https://github.com/vishalgangwar85/My-Portfolio-) | HTML • CSS • JS | Personal developer portfolio website ([Live Demo](https://vishal-gangwar-portfolio.netlify.app/)). |
+| [**My-Portfolio-**](https://github.com/vishalgangwar85/My-Portfolio-) | HTML • CSS • JS | Personal developer portfolio website ([Live Demo](https://vishal-gangwar-portfolio.vercel.app/)). |
 
 ---
 
