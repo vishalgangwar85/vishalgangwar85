@@ -66,6 +66,19 @@ I am a **Full-Stack Web Developer**, **MCA Student** at Invertis University (Bar
 
 ---
 
+### GitHub Contributions & Activity
+
+<p align="center">
+  <img src="./profile/stats.svg" alt="Vishal Gangwar GitHub Statistics" width="49%" />
+  <img src="./profile/streak.svg" alt="Vishal Gangwar GitHub Contribution Streak" width="49%" />
+</p>
+
+<p align="center">
+  <img src="./profile/activity-graph.svg" alt="Vishal Gangwar Contribution Activity Graph" width="99%" />
+</p>
+
+---
+
 ### Connect & Collaborations
 
 Open to **Full-Stack Software Engineering roles**, **Freelance Web Development**, and **Technical Collaborations**.
